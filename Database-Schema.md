@@ -1,4 +1,4 @@
-[Image of Schema](https://dbdiagram.io/embed/61441bea825b5b0146066905)
+[Image of Schema](https://dbdiagram.io/d/6193582702cf5d186b580db2)
 
 ## `Users`
 | Column Name    | Data Type   | Details                  |
