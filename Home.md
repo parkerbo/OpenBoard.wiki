@@ -14,5 +14,5 @@ Schema of the PostgreSQL database
 # [Wireframes](https://github.com/parkerbo/OpenBoard/wiki/Wireframes)
 Wireframes of site pages
 
-#[API Routes]()
+# [API Routes]()
 Routes for the backend of the site
