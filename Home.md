@@ -8,7 +8,7 @@ List of features needed for the minimum viable product, MVP
 # [User Stories](https://github.com/parkerbo/OpenBoard/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-# [Database Schema]()
+# [Database Schema](https://github.com/parkerbo/OpenBoard/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
 # [Wireframes](https://github.com/parkerbo/OpenBoard/wiki/Wireframes)
