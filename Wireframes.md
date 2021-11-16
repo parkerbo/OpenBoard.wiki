@@ -3,6 +3,7 @@
 
 ## Login/Signup
 * Signup will be just like login but with extra fields
+
 ![](https://i.ibb.co/XVYqDWQ/Login-Signup.png)
 
 ## Dashboard
