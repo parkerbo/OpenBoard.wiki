@@ -5,7 +5,7 @@ OpenBoard is an Asana clone with an emphasis on bug tracking for software develo
 # [Feature List](https://github.com/parkerbo/OpenBoard/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
-# [User Stories]()
+# [User Stories](https://github.com/parkerbo/OpenBoard/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 # [Database Schema]()
