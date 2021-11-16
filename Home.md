@@ -10,3 +10,6 @@ List of user stories for each feature and their respective acceptance criteria
 
 # [Database Schema]()
 Schema of the PostgreSQL database
+
+# [Wireframes](https://github.com/parkerbo/OpenBoard/wiki/Wireframes)
+Wireframes of site pages
